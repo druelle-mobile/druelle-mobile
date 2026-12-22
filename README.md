@@ -31,4 +31,4 @@ I studied genetics and behavioural ecology before moving to software, which help
 
 ### Say hello
 
-[LinkedIn](https://www.linkedin.com/in/geoffrey-druelle) · [geoffrey@druelle.ovh](mailto:geoffrey@druelle.ovh) · 🇫🇷 French, 🇬🇧 English
+[druelle.ovh](https://druelle.ovh) · [LinkedIn](https://www.linkedin.com/in/geoffrey-druelle) · [geoffrey@druelle.ovh](mailto:geoffrey@druelle.ovh) · 🇫🇷 French, 🇬🇧 English
