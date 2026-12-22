@@ -24,10 +24,10 @@ I studied genetics and behavioural ecology before moving to software, which help
 
 ### Side projects
 
-| 🔍 Android Resource Analyzer | 📦 Parcel Tracker |
+| 🔍 [Android Resource Analyzer](https://github.com/druelle-mobile/Android-Resources-Analyzer) | 📦 Parcel Tracker |
 |:--|:--|
 | Finds unused resources, classes and assets without running Gradle, then generates cleanup scripts. | Tracks parcels, with barcode scanning and background sync. |
-| `Python` · private for now | `Kotlin` `Compose` · private for now |
+| `Python` · [source code](https://github.com/druelle-mobile/Android-Resources-Analyzer) | `Kotlin` `Compose` · private for now |
 
 ### Say hello
 
